@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TradeTrek — Imported Chocolates & Premium Water Delivery</title>
+<meta name="description" content="TradeTrek delivers authentic imported chocolates and premium 19-litre drinking water to homes, offices and businesses — free doorstep delivery, every time.">
+<link rel="canonical" href="https://tradetrek.store/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TradeTrek — Imported Chocolates & Premium Water Delivery">
+<meta property="og:description" content="Authentic imported chocolates and premium 19-litre drinking water, delivered free to your doorstep.">
+<meta property="og:url" content="https://tradetrek.store/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='10' y='30' width='55' height='40' rx='10' fill='%23F6C79A'/%3E%3Ctext x='50' y='58' font-family='Georgia,serif' font-style='italic' font-weight='700' font-size='34' fill='%2323201A' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --cream: #f8f6e3;
+    --cream-deep: #efeac6;
+    --paper: #fffdf6;
+    --ink: #23201a;
+    --ink-soft: #5c5646;
+    --peach: #f6c79a;
+    --peach-line: #e8ac74;
+    --cocoa: #5b2e1f;
+    --cocoa-soft: #8c5a3e;
+    --sky: #2f9bc7;
+    --sky-deep: #145a76;
+    --sky-tint: #dff1f7;
+    --cocoa-tint: #f1ded1;
+    --line: rgba(35,32,26,0.14);
+    --shadow: 0 18px 40px -22px rgba(35,32,26,0.35);
+    --radius-lg: 28px;
+    --radius-md: 16px;
+    --radius-sm: 10px;
+    --maxw: 1180px;
+    --font-display: -apple-system, "Segoe UI", "Segoe UI Variable", "Helvetica Neue", Arial, sans-serif;
+    --font-body: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  }
+
+  *,*::before,*::after{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior: auto; }
+    *,*::before,*::after{ animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+
+  body{
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img,svg{ display:block; max-width: 100%; }
+  a{ color: inherit; }
+  .wrap{ max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(20px,4vw,48px); }
+  section{ position: relative; }
+  h1,h2,h3{ font-family: var(--font-display); text-wrap: balance; margin: 0; }
+  p{ margin: 0; }
+  .eyebrow{
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--cocoa-soft);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .eyebrow::before{ content:""; width: 26px; height: 1px; background: var(--peach-line); display:inline-block; }
+
+  .italic-chip{
+    font-style: italic;
+    font-weight: 700;
+    background: var(--peach);
+    padding: 0.02em 0.32em;
+    border-radius: 8px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  /* ---------- nav ---------- */
+  header.site{
+    position: sticky; top:0; z-index: 40;
+    background: rgba(248,246,227,0.92);
+    backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 14px clamp(20px,4vw,48px);
+    max-width: var(--maxw); margin: 0 auto;
+    gap: 24px;
+  }
+  .logo{ display:flex; flex-direction:column; line-height:1; text-decoration:none; color:var(--ink); }
+  .logo .mark{ font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; letter-spacing: -0.01em; }
+  .logo .mark .k{ color: var(--sky); }
+  .logo .tag{ font-size: 0.62rem; letter-spacing: 0.08em; color: var(--ink-soft); margin-top: 7px; }
+
+  nav.links{ display:flex; align-items:center; gap: clamp(14px,2.4vw,30px); }
+  nav.links a{
+    text-decoration:none; font-size: 0.94rem; color: var(--ink-soft); font-weight: 600;
+    position:relative; padding: 4px 2px;
+  }
+  nav.links a:not(.btn):hover{ color: var(--cocoa); }
+  nav.links a:focus-visible, .btn:focus-visible, .icon-btn:focus-visible, .menu-toggle:focus-visible{
+    outline: 2px solid var(--sky); outline-offset: 3px; border-radius: 4px;
+  }
+
+  .btn{
+    display:inline-flex; align-items:center; gap:9px;
+    font-family: var(--font-body); font-weight: 700; font-size: 0.92rem;
+    padding: 13px 26px; border-radius: 999px; text-decoration:none;
+    border: 1.5px solid transparent; white-space: nowrap; flex-shrink: 0;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, color 0.15s ease;
+  }
+  .btn.primary{ background: var(--cocoa); color: var(--paper); box-shadow: 0 10px 24px -12px rgba(91,46,31,0.55); }
+  .btn.primary:hover{ color: var(--paper); transform: translateY(-1px); box-shadow: 0 14px 28px -12px rgba(91,46,31,0.6); }
+  .btn.ghost{ background: transparent; border-color: var(--line); color: var(--ink); }
+  .btn.ghost:hover{ border-color: var(--cocoa-soft); }
+  .btn.sky{ background: var(--sky); color: var(--paper); box-shadow: 0 10px 24px -12px rgba(20,90,118,0.5); }
+  .btn.sky:hover{ transform: translateY(-1px); }
+  .btn svg{ width:17px; height:17px; flex-shrink:0; }
+  nav.links .btn{ padding-left: 34px; padding-right: 34px; }
+
+  .menu-toggle{ display:none; background:none; border:1px solid var(--line); border-radius: 10px; padding:8px; cursor:pointer; }
+  .menu-toggle svg{ width:22px; height:22px; }
+
+  /* ---------- hero ---------- */
+  .hero{ padding: clamp(40px,7vw,88px) 0 clamp(50px,8vw,96px); overflow:hidden; }
+  .hero .wrap{ display:grid; grid-template-columns: 1.05fr 0.85fr; gap: clamp(30px,5vw,60px); align-items:center; }
+  .hero h1{ font-size: clamp(2.3rem, 4.6vw, 3.6rem); font-weight: 800; letter-spacing:-0.015em; margin: 18px 0 20px; color: var(--ink); }
+  .hero p.lead{ font-size: 1.08rem; color: var(--ink-soft); max-width: 54ch; margin-bottom: 30px; }
+  .hero .ctas{ display:flex; gap:14px; flex-wrap:wrap; }
+
+  .route-art{ position:relative; aspect-ratio: 1/1; max-width: 460px; margin: 0 auto; }
+  .route-art svg{ width:100%; height:100%; }
+  .route-path{ fill:none; stroke: var(--cocoa-soft); stroke-width:2; stroke-dasharray: 7 9; stroke-linecap:round; }
+  .route-anim{ stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 2.4s ease-out 0.3s forwards; }
+  @keyframes draw{ to{ stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce){ .route-anim{ animation:none; stroke-dashoffset:0; } }
+  .route-label{ font-family: var(--font-mono); font-size: 10px; letter-spacing:0.06em; fill: var(--ink-soft); text-transform:uppercase; }
+
+  /* ---------- sections shared ---------- */
+  .section{ padding: clamp(56px,8vw,96px) 0; }
+  .section.alt{ background: var(--cream-deep); }
+  .section-head{ max-width: 62ch; margin-bottom: clamp(30px,5vw,48px); }
+  .section-head h2{ font-size: clamp(1.7rem,3vw,2.35rem); font-weight: 800; letter-spacing:-0.01em; margin-top: 12px; }
+  .section-head p{ color: var(--ink-soft); margin-top: 12px; font-size: 1.02rem; }
+
+  .reveal{ opacity:0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  /* ---------- about ---------- */
+  .about-grid{ display:grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(30px,5vw,56px); align-items:start; }
+  .about-grid .copy p + p{ margin-top: 16px; color: var(--ink-soft); }
+  .about-grid .copy p:first-child{ font-size: 1.06rem; color: var(--ink); }
+
+  .manifest{
+    background: var(--paper); border-radius: var(--radius-md); box-shadow: var(--shadow);
+    padding: 26px 26px 22px; position:relative;
+  }
+  .manifest::before{
+    content:""; position:absolute; top:0; left:24px; right:24px; height:0;
+    border-top: 2px dashed var(--peach-line);
+  }
+  .manifest h3{ font-family: var(--font-mono); font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase; color: var(--cocoa-soft); margin: 14px 0 16px; }
+  .manifest ul{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px; }
+  .manifest li{ display:flex; gap:12px; align-items:flex-start; font-size:0.95rem; }
+  .manifest li strong{ display:block; font-size:0.98rem; }
+  .manifest li span.sub{ color: var(--ink-soft); font-size:0.86rem; }
+  .manifest .ic{ width:20px; height:20px; color: var(--sky-deep); flex-shrink:0; margin-top:2px; }
+
+  /* ---------- products (two lane) ---------- */
+  .lanes{ display:grid; grid-template-columns: 1fr 1fr; gap: clamp(20px,3vw,28px); }
+  .lane{ border-radius: var(--radius-lg); padding: clamp(26px,4vw,36px); position:relative; overflow:hidden; }
+  .lane.cocoa{ background: var(--cocoa); color: var(--cream); }
+  .lane.sky{ background: var(--sky-deep); color: var(--cream); }
+  .lane .lane-icon{ width:44px; height:44px; padding:10px; border-radius:14px; margin-bottom:18px; }
+  .lane.cocoa .lane-icon{ background: rgba(246,199,154,0.18); color: var(--peach); }
+  .lane.sky .lane-icon{ background: rgba(223,241,247,0.16); color: var(--sky-tint); }
+  .lane h3{ font-size: 1.5rem; font-weight:800; margin-bottom:10px; }
+  .lane p.desc{ color: rgba(255,253,246,0.82); max-width: 46ch; margin-bottom:20px; }
+
+  .pill-grid{ display:flex; flex-wrap:wrap; gap:9px; margin-bottom: 8px; }
+  .pill{
+    font-size:0.86rem; font-weight:600; padding:7px 14px; border-radius:999px;
+    background: rgba(246,199,154,0.16); border:1px solid rgba(246,199,154,0.35); color: var(--peach);
+  }
+
+  .price-card{
+    background: rgba(255,253,246,0.08); border:1px solid rgba(255,253,246,0.22);
+    border-radius: var(--radius-md); padding: 22px; margin-top: 10px;
+  }
+  .price-row{ display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .price-now{ font-family: var(--font-mono); font-size: 2.4rem; font-weight:700; font-variant-numeric: tabular-nums; color: var(--sky-tint); }
+  .price-was{ font-family: var(--font-mono); font-size:1.1rem; text-decoration: line-through; opacity:0.55; font-variant-numeric: tabular-nums; }
+  .price-unit{ font-size:0.85rem; opacity:0.8; }
+  .price-badge{
+    display:inline-flex; align-items:center; gap:6px; margin-top:12px;
+    background: var(--sky-tint); color: var(--sky-deep); font-weight:700; font-size:0.8rem;
+    padding:6px 12px; border-radius:999px;
+  }
+  .price-badge svg{ width:14px; height:14px; }
+  .lane .btn{ margin-top:20px; }
+  .lane.cocoa .btn.primary{ background: var(--peach); color: var(--cocoa); box-shadow:none; }
+  .lane.sky .btn.primary{ background: var(--sky-tint); color: var(--sky-deep); box-shadow:none; }
+
+  /* ---------- why grid ---------- */
+  .why-grid{ display:grid; grid-template-columns: repeat(auto-fit, minmax(230px,1fr)); gap: 18px; }
+  .why-card{
+    background: var(--paper); border-radius: var(--radius-md); padding: 20px; box-shadow: var(--shadow);
+    display:flex; gap:14px; align-items:flex-start;
+  }
+  .why-card .ic{ width:22px; height:22px; color: var(--sky-deep); flex-shrink:0; margin-top:2px; }
+  .why-card strong{ font-size: 0.98rem; }
+
+  /* ---------- mission/vision ---------- */
+  .mv-grid{ display:grid; grid-template-columns: 1fr 1fr; gap: clamp(18px,3vw,24px); }
+  .mv-card{
+    background: var(--paper); border-radius: var(--radius-lg); padding: clamp(26px,4vw,34px);
+    box-shadow: var(--shadow); border-top: 4px solid var(--peach-line);
+  }
+  .mv-card.vision{ border-top-color: var(--sky); }
+  .mv-card .eyebrow{ margin-bottom: 10px; }
+  .mv-card h3{ font-size:1.3rem; font-weight:800; margin-bottom:12px; }
+  .mv-card p{ color: var(--ink-soft); }
+
+  /* ---------- serving (route stops) ---------- */
+  .stops{ position:relative; }
+  .stops .stop-line{ position:absolute; top:26px; left:0; right:0; height:1px; background: var(--line); z-index:0; }
+  .stops-row{ position:relative; z-index:1; display:grid; grid-template-columns: repeat(5,1fr); gap: 14px; }
+  .stop{ display:flex; flex-direction:column; align-items:center; text-align:center; gap:12px; }
+  .stop .node{
+    width:52px; height:52px; border-radius:50%; background: var(--paper); border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; box-shadow: var(--shadow);
+  }
+  .stop .node svg{ width:24px; height:24px; color: var(--cocoa); }
+  .stop span{ font-size:0.85rem; font-weight:600; color: var(--ink-soft); max-width: 15ch; }
+
+  /* ---------- final CTA ---------- */
+  .cta-band{
+    background: var(--ink); color: var(--cream); border-radius: var(--radius-lg);
+    padding: clamp(36px,6vw,56px); display:grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items:center;
+  }
+  .cta-band h2{ font-size: clamp(1.6rem,3vw,2.2rem); font-weight:800; }
+  .cta-band p{ color: rgba(248,246,227,0.75); margin-top:10px; max-width: 42ch; }
+  .cta-contacts{ display:flex; flex-direction:column; gap:12px; }
+  .contact-row{ display:flex; align-items:center; gap:12px; text-decoration:none; color: var(--cream); font-weight:600; }
+  .contact-row .ic{ width:20px; height:20px; color: var(--peach); flex-shrink:0; }
+  .contact-row:hover{ color: var(--peach); }
+
+  /* ---------- footer ---------- */
+  footer{ padding: 36px 0 44px; }
+  footer .wrap{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:18px; align-items:center; border-top:1px solid var(--line); padding-top:26px; }
+  footer .foot-logo{ font-family: var(--font-display); font-weight:800; font-size:1.1rem; }
+  footer .foot-logo .k{ color: var(--sky); }
+  footer .copy{ font-size:0.85rem; color: var(--ink-soft); }
+
+  /* ---------- floating whatsapp ---------- */
+  .float-wa{
+    position: fixed; right: 22px; bottom: 22px; z-index: 50;
+    width:56px; height:56px; border-radius:50%; background:#2ea862; color:#fff;
+    display:flex; align-items:center; justify-content:center; box-shadow: 0 14px 30px -10px rgba(0,0,0,0.4);
+    text-decoration:none;
+  }
+  .float-wa svg{ width:26px; height:26px; }
+  .float-wa:hover{ transform: scale(1.06); }
+
+  @media (max-width: 880px){
+    nav.links{ display:none; }
+    .menu-toggle{ display:inline-flex; align-items:center; justify-content:center; }
+    header.site.open nav.links{
+      display:flex; position:absolute; top:100%; left:0; right:0; background: var(--cream);
+      flex-direction:column; align-items:flex-start; padding: 18px clamp(20px,4vw,48px) 22px; border-bottom:1px solid var(--line);
+      gap:16px;
+    }
+    .hero .wrap{ grid-template-columns: 1fr; }
+    .route-art{ order:-1; max-width: 300px; }
+    .about-grid{ grid-template-columns: 1fr; }
+    .lanes{ grid-template-columns: 1fr; }
+    .mv-grid{ grid-template-columns: 1fr; }
+    .stops-row{ grid-template-columns: repeat(3,1fr); row-gap: 22px; }
+    .stop-line{ display:none; }
+    .cta-band{ grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site" id="siteHeader">
+  <div class="nav">
+    <a href="#" class="logo">
+      <span class="mark"><span class="italic-chip">Trade</span>Tre<span class="k">k</span></span>
+      <span class="tag">Excellence Delivered, Every Time</span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#why">Why Us</a>
+      <a href="#serving">Serving</a>
+      <a href="#contact">Contact</a>
+      <a href="https://wa.me/923314444522?text=Hi%20TradeTrek%2C%20I%27d%20like%20to%20place%20an%20order." class="btn primary" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.36 7.56L4 20l1.03-4.5A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+        Order on WhatsApp
+      </a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Imported Chocolates · Purified Water · Doorstep Delivery</span>
+      <h1>Bringing premium products to <span class="italic-chip">your doorstep</span>.</h1>
+      <p class="lead">TradeTrek sources authentic imported chocolates and delivers premium 19-litre drinking water — with reliable service and free delivery to homes, offices, and businesses.</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://wa.me/923314444522?text=Hi%20TradeTrek%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.36 7.56L4 20l1.03-4.5A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+          Order on WhatsApp
+        </a>
+        <a class="btn ghost" href="#products">See what we carry</a>
+      </div>
+    </div>
+    <div class="route-art" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <path class="route-path route-anim" d="M60 70 C 180 40, 260 120, 220 200 S 120 320, 320 330" />
+        <circle cx="60" cy="70" r="7" fill="#5b2e1f"/>
+        <text class="route-label" x="76" y="66">Imported from abroad</text>
+        <circle cx="320" cy="330" r="7" fill="#2f9bc7"/>
+        <text class="route-label" x="248" y="356">Your door</text>
+        <g transform="translate(196,190)">
+          <rect x="-16" y="-14" width="32" height="28" rx="6" fill="#f6c79a" stroke="#5b2e1f" stroke-width="1.5"/>
+          <line x1="-16" y1="0" x2="16" y2="0" stroke="#5b2e1f" stroke-width="1.2"/>
+          <line x1="0" y1="-14" x2="0" y2="14" stroke="#5b2e1f" stroke-width="1.2"/>
+        </g>
+        <g transform="translate(268,262)">
+          <path d="M0 -16 C 10 -4, 12 6, 0 16 C -12 6, -10 -4, 0 -16 Z" fill="#2f9bc7"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="copy reveal">
+        <span class="eyebrow">Who we are</span>
+        <h2 style="font-size:clamp(1.7rem,3vw,2.35rem); font-weight:800; margin:12px 0 18px;">A trusted supplier of imported chocolates and purified water</h2>
+        <p>TradeTrek is a trusted supplier of premium imported chocolates and purified drinking water. We carefully source authentic products and deliver them with convenience, quality, and customer satisfaction as our top priorities.</p>
+        <p>Whether you're craving your favorite international chocolates or need fresh drinking water delivered to your doorstep, TradeTrek ensures a smooth and dependable experience.</p>
+      </div>
+      <div class="manifest reveal">
+        <h3>Shipment manifest</h3>
+        <ul>
+          <li>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/></svg>
+            <span><strong>10+ imported brands</strong><span class="sub">KitKat, Toblerone, Ferrero Rocher, Kinder &amp; more</span></span>
+          </li>
+          <li>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s7 8 7 13a7 7 0 0 1-14 0c0-5 7-13 7-13Z"/></svg>
+            <span><strong>Rs. 150 / 19L bottle</strong><span class="sub">Down from Rs. 180 — for a limited time</span></span>
+          </li>
+          <li>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="7" width="15" height="12" rx="2"/><path d="M16 10h3l4 4v5h-7z"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg>
+            <span><strong>Free doorstep delivery</strong><span class="sub">On every order, no minimum</span></span>
+          </li>
+          <li>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-8h6v8"/></svg>
+            <span><strong>Homes to wholesale</strong><span class="sub">Families, offices, cafes &amp; retail stores</span></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="products">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we carry</span>
+      <h2>Two very different goods. One dependable delivery.</h2>
+      <p>From indulgent imports to everyday essentials — sourced, checked, and delivered with the same care.</p>
+    </div>
+    <div class="lanes">
+      <div class="lane cocoa reveal">
+        <div class="lane-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
+        </div>
+        <h3>Imported Chocolates</h3>
+        <p class="desc">A wide range of authentic imported chocolates and confectionery — perfect for personal use, gifting, retail stores, and corporate orders.</p>
+        <div class="pill-grid">
+          <span class="pill">KitKat</span>
+          <span class="pill">Feastables</span>
+          <span class="pill">Toblerone</span>
+          <span class="pill">M&amp;M's</span>
+          <span class="pill">Snickers</span>
+          <span class="pill">Mars</span>
+          <span class="pill">Twix</span>
+          <span class="pill">Bounty</span>
+          <span class="pill">Ferrero Rocher</span>
+          <span class="pill">Kinder</span>
+          <span class="pill">+ many more</span>
+        </div>
+        <a class="btn primary" href="https://wa.me/923314444522?text=Hi%20TradeTrek%2C%20I%27d%20like%20to%20order%20some%20imported%20chocolates." target="_blank" rel="noopener">Ask about chocolates</a>
+      </div>
+      <div class="lane sky reveal">
+        <div class="lane-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s7 8 7 13a7 7 0 0 1-14 0c0-5 7-13 7-13Z"/></svg>
+        </div>
+        <h3>Premium Drinking Water</h3>
+        <p class="desc">Fresh and hygienic 19-litre bottled water, delivered directly to your home or office.</p>
+        <div class="price-card">
+          <div class="price-row">
+            <span class="price-now">Rs. 150</span>
+            <span class="price-was">Rs. 180</span>
+            <span class="price-unit">/ 19L bottle</span>
+          </div>
+          <span class="price-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            FREE home delivery
+          </span>
+        </div>
+        <a class="btn primary" href="https://wa.me/923314444522?text=Hi%20TradeTrek%2C%20I%27d%20like%20to%20order%2019L%20water%20bottles." target="_blank" rel="noopener">Order water now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="why">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why TradeTrek</span>
+      <h2>Built around dependability</h2>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <strong>Authentic imported products</strong>
+      </div>
+      <div class="why-card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <strong>Affordable prices</strong>
+      </div>
+      <div class="why-card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <strong>Free doorstep delivery</strong>
+      </div>
+      <div class="why-card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <strong>Quality assurance</strong>
+      </div>
+      <div class="why-card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <strong>Fast &amp; reliable service</strong>
+      </div>
+      <div class="why-card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <strong>Customer satisfaction guaranteed</strong>
+      </div>
+      <div class="why-card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <strong>Suitable for homes, offices &amp; businesses</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="mv-grid reveal">
+      <div class="mv-card">
+        <span class="eyebrow">Our mission</span>
+        <h3>Quality, made convenient</h3>
+        <p>To provide premium-quality products with convenience, affordability, and excellent customer service — while building lasting relationships with our customers.</p>
+      </div>
+      <div class="mv-card vision">
+        <span class="eyebrow">Our vision</span>
+        <h3>A name you rely on</h3>
+        <p>To become a trusted household name by delivering quality products and exceptional service that customers can rely on every day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="serving">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Who we serve</span>
+      <h2>Every stop on the route</h2>
+    </div>
+    <div class="stops reveal">
+      <div class="stop-line"></div>
+      <div class="stops-row">
+        <div class="stop">
+          <div class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/></svg></div>
+          <span>Homes &amp; families</span>
+        </div>
+        <div class="stop">
+          <div class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/></svg></div>
+          <span>Offices &amp; corporate clients</span>
+        </div>
+        <div class="stop">
+          <div class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 4 4h16l1 5"/><path d="M4 9h16v11H4z"/><path d="M9 20v-6h6v6"/></svg></div>
+          <span>Retail stores</span>
+        </div>
+        <div class="stop">
+          <div class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h13"/><path d="M6 10h9v5a4.5 4.5 0 0 1-4.5 4.5H10A4 4 0 0 1 6 15z"/><path d="M15 11h2.5a2.5 2.5 0 0 1 0 5H15"/><path d="M8 3v2M11 3v2"/></svg></div>
+          <span>Cafes &amp; restaurants</span>
+        </div>
+        <div class="stop">
+          <div class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-8h6v8"/><path d="M3 9l9 6 9-6"/></svg></div>
+          <span>Wholesale customers</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <h2>Experience quality. Delivered.</h2>
+        <p>Quality products, competitive prices, free delivery — every time.</p>
+      </div>
+      <div class="cta-contacts">
+        <a class="contact-row" href="https://wa.me/923314444522?text=Hi%20TradeTrek%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.36 7.56L4 20l1.03-4.5A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+          0331-4444522 (WhatsApp)
+        </a>
+        <a class="contact-row" href="tel:+923314444522">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call us directly
+        </a>
+        <a class="contact-row" href="mailto:tradetrekofcl@gmail.com">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+          tradetrekofcl@gmail.com
+        </a>
+        <a class="contact-row" href="https://www.google.com/maps/search/?api=1&query=L%20block%2C%20Khayaban%20E%20Amin" target="_blank" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          L block, Khayaban-e-Amin
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-logo"><span class="italic-chip" style="background:var(--peach);">Trade</span>Tre<span class="k">k</span></div>
+    <span class="copy">&copy; <span id="year"></span> TradeTrek. All rights reserved.</span>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/923314444522?text=Hi%20TradeTrek%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.36 7.56L4 20l1.03-4.5A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const toggle = document.getElementById('menuToggle');
+  const header = document.getElementById('siteHeader');
+  toggle.addEventListener('click', () => {
+    const open = header.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => {
+    header.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
